@@ -81,6 +81,8 @@ library package RequirementsManagement {
         - A33 Trace to Dependent Peer Requirements: semantically covered by requirement grouping and allocation
         - A35 Criticality/Essentiality: covered by priority (A34)
         - A40 Type/Category: semantically covered by class specialization and subject/constraint types
+        - A47 to A49 Product Lines: semantically covered by linking elements to features of a feature model
+          (an element without such a link is common to every product configuration)
 
         Attributes not covered:
         - A11 System V&V Phase: not covered
@@ -88,7 +90,6 @@ library package RequirementsManagement {
         - A22 Change Proposed: not covered
         - A38 Key Driving Need/Req: not covered
         - A41 to A46 Applicability/Reuse: not covered
-        - A47 to A49 Product Lines: not covered
         */
 
         // Attributes related to traceability
